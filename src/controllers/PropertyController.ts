@@ -159,7 +159,9 @@ export default class PropertyController {
         try {
             const { id } = req.params;
             if (id) {
-                const property = await this.service.getPropertyById(id);
+                const property = await this.service.getPropertyById(
+                    id as string,
+                );
                 return res.status(200).json({ properties: property });
             } else {
                 return res

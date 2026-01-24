@@ -40,6 +40,4 @@ export default class PropertyService {
         if (!property) return null;
         return property;
     };
-
-    public saveProperty = async();
 }
