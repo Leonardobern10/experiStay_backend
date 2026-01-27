@@ -3,15 +3,12 @@ import Property from './Property.js';
 
 export default class ConcreteBuilderProperty implements BuilderProperty {
     private property!: Property;
-
     constructor() {
         this.reset();
     }
-
     reset() {
         this.property = new Property();
     }
-
     buildName(name: string): this {
         this.property.setName(name);
         return this;

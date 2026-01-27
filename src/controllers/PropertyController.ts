@@ -63,12 +63,10 @@ export default class PropertyController {
             const page: number = Number(req.query.page) || 1;
             const limit: number = Number(req.query.limit) || 10;
             const skip = (page - 1) * limit;
-
             const { all, count } = await this.service.getAllProperties(
                 skip,
                 limit,
             );
-
             const response = new ResponseDTO(
                 all,
                 count,
